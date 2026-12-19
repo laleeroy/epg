@@ -495,8 +495,8 @@
 <channel id="FoxSports1.us"><display-name>Fox Sports 1</display-name><url>https://tvtv.us</url></channel>
 <channel id="FoxSports2.us"><display-name>Fox Sports 2</display-name><url>https://tvtv.us</url></channel>
 <channel id="FoxWeather.us"><display-name>FOX Weather</display-name><url>https://tvtv.us</url></channel>
-<channel id="France24English.fr"><display-name>France 24 English</display-name><url>https://tvtv.us</url></channel>
 <channel id="France24English.fr"><display-name>France 24 (English)</display-name><url>https://singtel.com</url></channel>
+<channel id="France24English.fr"><display-name>France 24 English</display-name><url>https://tvtv.us</url></channel>
 <channel id="France24French.fr"><display-name>France 24 (French)</display-name><url>https://singtel.com</url></channel>
 <channel id="FreeformEast.us"><display-name>Freeform East</display-name><url>https://tvtv.us</url></channel>
 <channel id="FreeformWest.us"><display-name>Freeform West</display-name><url>https://tvtv.us</url></channel>
@@ -523,13 +523,13 @@
 <channel id="GetTV.us"><display-name>GetTV</display-name><url>https://tvtv.us</url></channel>
 <channel id="GlobalTrekker.sg"><display-name>GLOBAL TREKKER HD</display-name><url>https://mysky.com.ph</url></channel>
 <channel id="GMALifeTV.ph"><display-name>GMA Life TV</display-name><url>https://osn.com</url></channel>
-<channel id="GMALifeTV.ph"><display-name>GMA Life TV</display-name><url>https://tvtv.us</url></channel>
 <channel id="GMALifeTV.ph"><display-name>GMA Life TV</display-name><url>https://singtel.com</url></channel>
+<channel id="GMALifeTV.ph"><display-name>GMA Life TV</display-name><url>https://tvtv.us</url></channel>
 <channel id="GMANewsTV.ph"><display-name>GMA News TV</display-name><url>https://osn.com</url></channel>
-<channel id="GMANewsTV.ph"><display-name>GMA News</display-name><url>https://tvtv.us</url></channel>
 <channel id="GMANewsTV.ph"><display-name>GMA News TV</display-name><url>https://singtel.com</url></channel>
-<channel id="GMAPinoyTV.ph"><display-name>GMA Pinoy TV</display-name><url>https://tvtv.us</url></channel>
+<channel id="GMANewsTV.ph"><display-name>GMA News</display-name><url>https://tvtv.us</url></channel>
 <channel id="GMAPinoyTV.ph"><display-name>GMA Pinoy TV</display-name><url>https://singtel.com</url></channel>
+<channel id="GMAPinoyTV.ph"><display-name>GMA Pinoy TV</display-name><url>https://tvtv.us</url></channel>
 <channel id="GMAPinoyTVMiddleEast.ph"><display-name>GMA Pinoy TV</display-name><url>https://osn.com</url></channel>
 <channel id="GMATV.ph"><display-name>GMA</display-name><url>https://clickthecity.com</url></channel>
 <channel id="GODTV.uk"><display-name>GodTV</display-name><url>https://tvtv.us</url></channel>
